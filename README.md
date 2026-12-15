@@ -2,7 +2,7 @@
 
 # Table_Skirt
 
-![](/project.svg)
+![](/project.png)
 
 
 

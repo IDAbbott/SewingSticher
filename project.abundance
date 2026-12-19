@@ -42,14 +42,14 @@
         },
         {
           "name": "height",
-          "ioValue": 2
+          "ioValue": 3
         }
       ]
     },
     {
       "atomType": "Export",
-      "x": 0.5173,
-      "y": 0.2702,
+      "x": 0.5973,
+      "y": 0.2681,
       "uniqueID": "id-4040",
       "ioValues": [
         {
@@ -82,20 +82,20 @@
     },
     {
       "atomType": "Circle",
-      "x": 0.1936,
-      "y": 0.1787,
+      "x": 0.2027,
+      "y": 0.7638,
       "uniqueID": "id-4047",
       "ioValues": [
         {
           "name": "diameter",
-          "ioValue": 60
+          "ioValue": 45
         }
       ]
     },
     {
       "atomType": "Extrude",
-      "x": 0.2936,
-      "y": 0.1787,
+      "x": 0.3182,
+      "y": 0.7383,
       "uniqueID": "id-4050",
       "ioValues": [
         {
@@ -109,17 +109,28 @@
       ]
     },
     {
-      "atomType": "Fusion",
-      "x": 0.3336,
-      "y": 0.2809,
-      "uniqueID": "id-4054",
+      "atomType": "Assembly",
+      "x": 0.4445,
+      "y": 0.6085,
+      "uniqueID": "id-4060",
       "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": false
+        },
         {
           "name": "Shape 1",
           "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
-      ],
-      "unionType": "Fusion"
+      ]
     }
   ],
   "allConnectors": [
@@ -129,14 +140,9 @@
       "ap2ID": "id-4036"
     },
     {
-      "ap2Name": "number or geometry",
+      "ap2Name": "Shape 1",
       "ap1ID": "id-4036",
-      "ap2ID": "id-3698"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-4036",
-      "ap2ID": "id-4040"
+      "ap2ID": "id-4060"
     },
     {
       "ap2Name": "geometry",
@@ -144,9 +150,19 @@
       "ap2ID": "id-4050"
     },
     {
-      "ap2Name": "Shape 1",
+      "ap2Name": "Shape2",
       "ap1ID": "id-4050",
-      "ap2ID": "id-4054"
+      "ap2ID": "id-4060"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-4060",
+      "ap2ID": "id-3698"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4060",
+      "ap2ID": "id-4040"
     }
   ],
   "unitsKey": "MM",

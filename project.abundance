@@ -71,14 +71,14 @@
         },
         {
           "name": "Part Name",
-          "ioValue": "Table_Skirt",
-          "currentEquation": "Table_Skirt"
+          "ioValue": "Sticher",
+          "currentEquation": "Sticher"
         }
       ],
       "type": null,
       "resolution": 96,
       "importIndex": 0,
-      "partName": "Table_Skirt"
+      "partName": "Sticher"
     }
   ],
   "allConnectors": [

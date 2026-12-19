@@ -32,8 +32,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.3473,
-      "y": 0.4915,
+      "x": 0.2945,
+      "y": 0.5064,
       "uniqueID": "id-4036",
       "ioValues": [
         {
@@ -79,6 +79,47 @@
       "resolution": 96,
       "importIndex": 0,
       "partName": "Sticher"
+    },
+    {
+      "atomType": "Circle",
+      "x": 0.1936,
+      "y": 0.1787,
+      "uniqueID": "id-4047",
+      "ioValues": [
+        {
+          "name": "diameter",
+          "ioValue": 60
+        }
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.2936,
+      "y": 0.1787,
+      "uniqueID": "id-4050",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 2
+        }
+      ]
+    },
+    {
+      "atomType": "Fusion",
+      "x": 0.3336,
+      "y": 0.2809,
+      "uniqueID": "id-4054",
+      "ioValues": [
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "unionType": "Fusion"
     }
   ],
   "allConnectors": [
@@ -96,6 +137,16 @@
       "ap2Name": "geometry",
       "ap1ID": "id-4036",
       "ap2ID": "id-4040"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4047",
+      "ap2ID": "id-4050"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-4050",
+      "ap2ID": "id-4054"
     }
   ],
   "unitsKey": "MM",

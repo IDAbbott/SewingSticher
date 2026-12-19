@@ -1,171 +1,171 @@
 {
-    "atomType": "Molecule",
-    "x": 0,
-    "y": 0,
-    "uniqueID": "id-3697",
-    "name": "SewingSticher",
-    "topLevel": true,
-    "allAtoms": [
+  "atomType": "Molecule",
+  "x": 0,
+  "y": 0,
+  "uniqueID": "id-3697",
+  "name": "SewingSticher",
+  "topLevel": true,
+  "allAtoms": [
+    {
+      "atomType": "Output",
+      "x": 0.98,
+      "y": 0.5,
+      "uniqueID": "id-3698",
+      "ioValues": [
         {
-            "atomType": "Output",
-            "x": 0.98,
-            "y": 0.5,
-            "uniqueID": "id-3698",
-            "ioValues": [
-                {
-                    "name": "number or geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ]
-        },
-        {
-            "atomType": "Import",
-            "x": 0.1764,
-            "y": 0.4979,
-            "uniqueID": "id-4034",
-            "fileName": "Sticher.svg",
-            "name": "Import",
-            "type": "SVG",
-            "repoOwner": "IDAbbott",
-            "repoName": "Table_Skirt",
-            "SVGwidth": 35
-        },
-        {
-            "atomType": "Extrude",
-            "x": 0.2945,
-            "y": 0.5064,
-            "uniqueID": "id-4036",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "height",
-                    "ioValue": 3
-                }
-            ]
-        },
-        {
-            "atomType": "Export",
-            "x": 0.5973,
-            "y": 0.2681,
-            "uniqueID": "id-4040",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "File Type",
-                    "ioValue": "STEP",
-                    "currentEquation": "STEP"
-                },
-                {
-                    "name": "Resolution (dpi)",
-                    "ioValue": 96
-                },
-                {
-                    "name": "STL Tolerance",
-                    "ioValue": 0.05
-                },
-                {
-                    "name": "Part Name",
-                    "ioValue": "Sticher",
-                    "currentEquation": "Sticher"
-                }
-            ],
-            "type": null,
-            "resolution": 96,
-            "importIndex": 0,
-            "partName": "Sticher"
-        },
-        {
-            "atomType": "Circle",
-            "x": 0.2027,
-            "y": 0.7638,
-            "uniqueID": "id-4047",
-            "ioValues": [
-                {
-                    "name": "diameter",
-                    "ioValue": 45
-                }
-            ]
-        },
-        {
-            "atomType": "Extrude",
-            "x": 0.3182,
-            "y": 0.7383,
-            "uniqueID": "id-4050",
-            "ioValues": [
-                {
-                    "name": "geometry",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "height",
-                    "ioValue": 2
-                }
-            ]
-        },
-        {
-            "atomType": "Assembly",
-            "x": 0.4445,
-            "y": 0.6085,
-            "uniqueID": "id-4060",
-            "ioValues": [
-                {
-                    "name": "makeDisjoint",
-                    "ioValue": false
-                },
-                {
-                    "name": "Shape 1",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "Shape2",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                    "name": "Shape3",
-                    "ioValue": "__GEOMETRY_INPUT__"
-                }
-            ]
+          "name": "number or geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
-    ],
-    "allConnectors": [
+      ]
+    },
+    {
+      "atomType": "Import",
+      "x": 0.1764,
+      "y": 0.4979,
+      "uniqueID": "id-4034",
+      "fileName": "Sticher.svg",
+      "name": "Import",
+      "type": "SVG",
+      "repoOwner": "IDAbbott",
+      "repoName": "Table_Skirt",
+      "SVGwidth": 35
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.2945,
+      "y": 0.5064,
+      "uniqueID": "id-4036",
+      "ioValues": [
         {
-            "ap2Name": "geometry",
-            "ap1ID": "id-4034",
-            "ap2ID": "id-4036"
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-            "ap2Name": "geometry",
-            "ap1ID": "id-4036",
-            "ap2ID": "id-4040"
-        },
-        {
-            "ap2Name": "Shape 1",
-            "ap1ID": "id-4036",
-            "ap2ID": "id-4060"
-        },
-        {
-            "ap2Name": "geometry",
-            "ap1ID": "id-4047",
-            "ap2ID": "id-4050"
-        },
-        {
-            "ap2Name": "Shape2",
-            "ap1ID": "id-4050",
-            "ap2ID": "id-4060"
-        },
-        {
-            "ap2Name": "number or geometry",
-            "ap1ID": "id-4060",
-            "ap2ID": "id-3698"
+          "name": "height",
+          "ioValue": 3
         }
-    ],
-    "unitsKey": "MM",
-    "fileTypeVersion": 1,
-    "filetypeVersion": 1
+      ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.5973,
+      "y": 0.2681,
+      "uniqueID": "id-4040",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Sticher",
+          "currentEquation": "Sticher"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Sticher"
+    },
+    {
+      "atomType": "Circle",
+      "x": 0.2027,
+      "y": 0.7638,
+      "uniqueID": "id-4047",
+      "ioValues": [
+        {
+          "name": "diameter",
+          "ioValue": 45
+        }
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.3182,
+      "y": 0.7383,
+      "uniqueID": "id-4050",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 2
+        }
+      ]
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.4445,
+      "y": 0.6085,
+      "uniqueID": "id-4060",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": false
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    }
+  ],
+  "allConnectors": [
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4034",
+      "ap2ID": "id-4036"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4036",
+      "ap2ID": "id-4040"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-4036",
+      "ap2ID": "id-4060"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4047",
+      "ap2ID": "id-4050"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-4050",
+      "ap2ID": "id-4060"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-4060",
+      "ap2ID": "id-3698"
+    }
+  ],
+  "unitsKey": "MM",
+  "fileTypeVersion": 1,
+  "filetypeVersion": 1
 }

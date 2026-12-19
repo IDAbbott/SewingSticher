@@ -19,60 +19,83 @@
       ]
     },
     {
-      "atomType": "Circle",
-      "x": 0.2564,
-      "y": 0.3489,
-      "uniqueID": "id-4011",
-      "ioValues": [
-        {
-          "name": "diameter",
-          "ioValue": 10
-        }
-      ]
-    },
-    {
       "atomType": "Import",
-      "x": 0.2455,
-      "y": 0.5915,
-      "uniqueID": "id-4017",
-      "fileName": "Screenshot 2026-12-19 122211.png",
+      "x": 0.1764,
+      "y": 0.4979,
+      "uniqueID": "id-4034",
+      "fileName": "Sticher.svg",
       "name": "Import",
-      "type": "PNG",
+      "type": "SVG",
       "repoOwner": "IDAbbott",
       "repoName": "Table_Skirt",
-      "SVGwidth": 10
+      "SVGwidth": 35
     },
     {
-      "atomType": "Assembly",
-      "x": 0.3773,
-      "y": 0.6894,
-      "uniqueID": "id-4023",
+      "atomType": "Extrude",
+      "x": 0.3473,
+      "y": 0.4915,
+      "uniqueID": "id-4036",
       "ioValues": [
         {
-          "name": "makeDisjoint",
-          "ioValue": false
-        },
-        {
-          "name": "Shape 1",
+          "name": "geometry",
           "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-          "name": "Shape2",
-          "ioValue": "__GEOMETRY_INPUT__"
+          "name": "height",
+          "ioValue": 2
         }
       ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.5173,
+      "y": 0.2702,
+      "uniqueID": "id-4040",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Table_Skirt",
+          "currentEquation": "Table_Skirt"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Table_Skirt"
     }
   ],
   "allConnectors": [
     {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4034",
+      "ap2ID": "id-4036"
+    },
+    {
       "ap2Name": "number or geometry",
-      "ap1ID": "id-4017",
+      "ap1ID": "id-4036",
       "ap2ID": "id-3698"
     },
     {
-      "ap2Name": "Shape 1",
-      "ap1ID": "id-4017",
-      "ap2ID": "id-4023"
+      "ap2Name": "geometry",
+      "ap1ID": "id-4036",
+      "ap2ID": "id-4040"
     }
   ],
   "unitsKey": "MM",

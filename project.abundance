@@ -140,6 +140,11 @@
       "ap2ID": "id-4036"
     },
     {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4036",
+      "ap2ID": "id-4040"
+    },
+    {
       "ap2Name": "Shape 1",
       "ap1ID": "id-4036",
       "ap2ID": "id-4060"
@@ -158,11 +163,6 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-4060",
       "ap2ID": "id-3698"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-4060",
-      "ap2ID": "id-4040"
     }
   ],
   "unitsKey": "MM",

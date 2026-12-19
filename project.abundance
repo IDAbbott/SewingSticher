@@ -117,7 +117,7 @@
       "ioValues": [
         {
           "name": "makeDisjoint",
-          "ioValue": false
+          "ioValue": true
         },
         {
           "name": "Shape 1",
@@ -132,6 +132,40 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.5155,
+      "y": 0.7532,
+      "uniqueID": "id-4085",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STL",
+          "currentEquation": "STL"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "SewingSticher",
+          "currentEquation": "SewingSticher"
+        }
+      ],
+      "type": "STL",
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "SewingSticher"
     }
   ],
   "allConnectors": [
@@ -164,6 +198,11 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-4060",
       "ap2ID": "id-3698"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-4060",
+      "ap2ID": "id-4085"
     }
   ],
   "unitsKey": "MM",

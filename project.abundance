@@ -28,7 +28,7 @@
       "type": "SVG",
       "repoOwner": "IDAbbott",
       "repoName": "Table_Skirt",
-      "SVGwidth": 35
+      "SVGwidth": 100
     },
     {
       "atomType": "Extrude",
@@ -88,7 +88,8 @@
       "ioValues": [
         {
           "name": "diameter",
-          "ioValue": 45
+          "ioValue": 100,
+          "currentEquation": "100"
         }
       ]
     },
@@ -104,7 +105,7 @@
         },
         {
           "name": "height",
-          "ioValue": 2
+          "ioValue": 1
         }
       ]
     },

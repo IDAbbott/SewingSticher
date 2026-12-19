@@ -29,13 +29,50 @@
           "ioValue": 10
         }
       ]
+    },
+    {
+      "atomType": "Import",
+      "x": 0.2455,
+      "y": 0.5915,
+      "uniqueID": "id-4017",
+      "fileName": "Screenshot 2026-12-19 122211.png",
+      "name": "Import",
+      "type": "PNG",
+      "repoOwner": "IDAbbott",
+      "repoName": "Table_Skirt",
+      "SVGwidth": 10
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.3773,
+      "y": 0.6894,
+      "uniqueID": "id-4023",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": false
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
     }
   ],
   "allConnectors": [
     {
       "ap2Name": "number or geometry",
-      "ap1ID": "id-4011",
+      "ap1ID": "id-4017",
       "ap2ID": "id-3698"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-4017",
+      "ap2ID": "id-4023"
     }
   ],
   "unitsKey": "MM",
